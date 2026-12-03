@@ -1,0 +1,112 @@
+{
+  "basis": "第三方保存的 GitHub Trending 滚动日榜，项目简介和语言使用当前信息",
+  "content_hash": "ad1864a32435f2ba65166698cd9a913afea6b80f5461386ce003df666164ecb6",
+  "entries": [
+    {
+      "chinese_description": "用于漏洞挖掘和外部红队工作的Claude Code技能包——85项技能、16个斜杠命令、681个披露报告模式（涵盖24个核心漏洞类别），以及企业身份+基础设施攻击矩阵。",
+      "full_name": "elementalsouls/Claude-BugHunter",
+      "language": "Python",
+      "original_description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "rank": 1,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/elementalsouls/Claude-BugHunter"
+    },
+    {
+      "chinese_description": "一个行之有效的代理技能框架和软件开发方法。",
+      "full_name": "obra/superpowers",
+      "language": "Shell",
+      "original_description": "An agentic skills framework & software development methodology that works.",
+      "rank": 2,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/obra/superpowers"
+    },
+    {
+      "chinese_description": "“CLI-Anything：让所有软件都具备原生代理功能” -- CLI-Hub：https://clianything.cc/",
+      "full_name": "HKUDS/CLI-Anything",
+      "language": "Python",
+      "original_description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "rank": 3,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/HKUDS/CLI-Anything"
+    },
+    {
+      "chinese_description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "full_name": "jingyaogong/minimind",
+      "language": "Python",
+      "original_description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "rank": 4,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/jingyaogong/minimind"
+    },
+    {
+      "chinese_description": "Cursor 插件规范和官方插件",
+      "full_name": "cursor/plugins",
+      "language": "TypeScript",
+      "original_description": "Cursor plugin specification and official plugins",
+      "rank": 5,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/cursor/plugins"
+    },
+    {
+      "chinese_description": "Firecrawl是让您的代理更智能的知识基础设施。它将您的代理连接到网络，并连接到我们的万物图书馆Alexandria。",
+      "full_name": "firecrawl/firecrawl",
+      "language": "TypeScript",
+      "original_description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "rank": 6,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/firecrawl/firecrawl"
+    },
+    {
+      "chinese_description": "官方 NGINX 开源代码仓库。",
+      "full_name": "nginx/nginx",
+      "language": "C",
+      "original_description": "The official NGINX Open Source repository.",
+      "rank": 7,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/nginx/nginx"
+    },
+    {
+      "chinese_description": "OpenVINO™ 是一款用于优化和部署 AI 推理的开源工具包",
+      "full_name": "openvinotoolkit/openvino",
+      "language": "C++",
+      "original_description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+      "rank": 8,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/openvinotoolkit/openvino"
+    },
+    {
+      "chinese_description": "适用于 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 和 Pi 的编辑图表设计。54 种图表类型。独立的 HTML + SVG。无阴影。无Mermaid杂乱。",
+      "full_name": "cathrynlavery/diagram-design",
+      "language": "HTML",
+      "original_description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "rank": 9,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/cathrynlavery/diagram-design"
+    },
+    {
+      "chinese_description": "排名第一的智能体社交搜索引擎。AI 代理技能，可在 Reddit、X、YouTube、TikTok、HN、Polymarket 和 15 个以上来源中研究任何主题。",
+      "full_name": "mvanhorn/last30days-skill",
+      "language": "Python",
+      "original_description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "rank": 10,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/mvanhorn/last30days-skill"
+    }
+  ],
+  "fetched_at": "2026-12-02T08:38:05+00:00",
+  "source": "antonkomarev/github-trending-archive",
+  "target_date": "2026-12-02",
+  "warnings": [
+    "本项目的快照缺失，使用[同日历史归档](https://raw.githubusercontent.com/antonkomarev/github-trending-archive/50d0eb5308cd8cbf98f86b6288401bce42b61b24/archive/repository/2026/2026-12-02/(null).json)。归档未保存当时的 Star 数。"
+  ]
+}
