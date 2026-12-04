@@ -1,0 +1,110 @@
+{
+  "basis": "GitHub daily Trending 滚动榜；抓取时刻快照，不代表北京时间自然日精确增量",
+  "content_hash": "75a07218ba0680227f3d304bb890045b38e8dca610579c3108c2024c3e8b1b6b",
+  "entries": [
+    {
+      "chinese_description": "真正工程师的技能。直接来自我的.agents目录。",
+      "full_name": "mattpocock/skills",
+      "language": "Shell",
+      "original_description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "rank": 1,
+      "stars": 339190,
+      "stars_today": 743,
+      "url": "https://github.com/mattpocock/skills"
+    },
+    {
+      "chinese_description": "Bitcoin Core集成/暂存树",
+      "full_name": "bitcoin/bitcoin",
+      "language": "C++",
+      "original_description": "Bitcoin Core integration/staging tree",
+      "rank": 2,
+      "stars": 90925,
+      "stars_today": 47,
+      "url": "https://github.com/bitcoin/bitcoin"
+    },
+    {
+      "chinese_description": "生成式UI的开放标准",
+      "full_name": "thesysdev/openui",
+      "language": "TypeScript",
+      "original_description": "The Open Standard for Generative UI",
+      "rank": 3,
+      "stars": 16901,
+      "stars_today": 222,
+      "url": "https://github.com/thesysdev/openui"
+    },
+    {
+      "chinese_description": "暂无项目简介",
+      "full_name": "andrewyng/openworker",
+      "language": "Python",
+      "original_description": "",
+      "rank": 4,
+      "stars": 20266,
+      "stars_today": 291,
+      "url": "https://github.com/andrewyng/openworker"
+    },
+    {
+      "chinese_description": "🎓计算机科学自学之路！",
+      "full_name": "Universidade-Livre/ciencia-da-computacao",
+      "language": null,
+      "original_description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+      "rank": 5,
+      "stars": 21241,
+      "stars_today": 58,
+      "url": "https://github.com/Universidade-Livre/ciencia-da-computacao"
+    },
+    {
+      "chinese_description": "一款轻量级的、类似 LXC 的容器运行时，适用于 Android 和 Linux。以原生方式运行完整的 Linux 发行版，且不会造成任何性能损失",
+      "full_name": "ravindu644/Droidspaces-OSS",
+      "language": "Kotlin",
+      "original_description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+      "rank": 6,
+      "stars": 2959,
+      "stars_today": 134,
+      "url": "https://github.com/ravindu644/Droidspaces-OSS"
+    },
+    {
+      "chinese_description": "Infisical是一个开源平台，用于保护密钥、证书、访问权限和AI代理。",
+      "full_name": "Infisical/infisical",
+      "language": "TypeScript",
+      "original_description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "rank": 7,
+      "stars": 31190,
+      "stars_today": 102,
+      "url": "https://github.com/Infisical/infisical"
+    },
+    {
+      "chinese_description": "Cursor 插件规范和官方插件",
+      "full_name": "cursor/plugins",
+      "language": "TypeScript",
+      "original_description": "Cursor plugin specification and official plugins",
+      "rank": 8,
+      "stars": 21565,
+      "stars_today": 279,
+      "url": "https://github.com/cursor/plugins"
+    },
+    {
+      "chinese_description": "适用于编码代理的 Chrome DevTools",
+      "full_name": "ChromeDevTools/chrome-devtools-mcp",
+      "language": "TypeScript",
+      "original_description": "Chrome DevTools for coding agents",
+      "rank": 9,
+      "stars": 60504,
+      "stars_today": 156,
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+    },
+    {
+      "chinese_description": "TradingAgents：迈向代理金融研究",
+      "full_name": "TauricResearch/TradingAgents",
+      "language": "TypeScript",
+      "original_description": "TradingAgents: Towards Agentic Finance Research",
+      "rank": 10,
+      "stars": 124872,
+      "stars_today": 212,
+      "url": "https://github.com/TauricResearch/TradingAgents"
+    }
+  ],
+  "fetched_at": "2026-12-05T00:00:08.299163+08:00",
+  "source": "github-trending",
+  "target_date": "2026-12-04",
+  "warnings": []
+}
