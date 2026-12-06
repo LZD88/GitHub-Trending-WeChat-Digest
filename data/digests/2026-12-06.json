@@ -1,0 +1,110 @@
+{
+  "basis": "GitHub daily Trending 滚动榜；抓取时刻快照，不代表北京时间自然日精确增量",
+  "content_hash": "ebaf9604e8cbcea1ef6c9b01008058647435df18a07c7c855a939b574ff48f32",
+  "entries": [
+    {
+      "chinese_description": "在任何消费级硬件上运行大型 AI 模型：一键安装，适用于 Windows/Linux/Mac。Strata 推理引擎支持所有英特尔、AMD、Nvidia 和苹果硬件。",
+      "full_name": "Niko1221/Strata",
+      "language": "C++",
+      "original_description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "rank": 1,
+      "stars": 53240,
+      "stars_today": 1171,
+      "url": "https://github.com/Niko1221/Strata"
+    },
+    {
+      "chinese_description": "Bitcoin Core集成/暂存树",
+      "full_name": "bitcoin/bitcoin",
+      "language": "C++",
+      "original_description": "Bitcoin Core integration/staging tree",
+      "rank": 2,
+      "stars": 91557,
+      "stars_today": 276,
+      "url": "https://github.com/bitcoin/bitcoin"
+    },
+    {
+      "chinese_description": "暂无项目简介",
+      "full_name": "andrewyng/openworker",
+      "language": "Python",
+      "original_description": "",
+      "rank": 3,
+      "stars": 21220,
+      "stars_today": 498,
+      "url": "https://github.com/andrewyng/openworker"
+    },
+    {
+      "chinese_description": "适用于 Apple Silicon 的 LLM 推理服务器，具备连续批处理和 SSD 缓存功能——从 macOS 菜单栏进行管理",
+      "full_name": "jundot/omlx",
+      "language": "Python",
+      "original_description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "rank": 4,
+      "stars": 24671,
+      "stars_today": 307,
+      "url": "https://github.com/jundot/omlx"
+    },
+    {
+      "chinese_description": "Infisical是一个开源平台，用于保护密钥、证书、访问权限和AI代理。",
+      "full_name": "Infisical/infisical",
+      "language": "TypeScript",
+      "original_description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "rank": 5,
+      "stars": 32415,
+      "stars_today": 702,
+      "url": "https://github.com/Infisical/infisical"
+    },
+    {
+      "chinese_description": "适用于编码代理的 Chrome DevTools",
+      "full_name": "ChromeDevTools/chrome-devtools-mcp",
+      "language": "TypeScript",
+      "original_description": "Chrome DevTools for coding agents",
+      "rank": 6,
+      "stars": 61253,
+      "stars_today": 405,
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+    },
+    {
+      "chinese_description": "VoiceStudio 是一款开源的、完全本地化的 ElevenLabs 替代产品，支持 646 种语言的语音克隆、语音设计、视频配音、听写、转录和有声读物制作。",
+      "full_name": "debpalash/VoiceStudio",
+      "language": "Python",
+      "original_description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "rank": 7,
+      "stars": 124157,
+      "stars_today": 736,
+      "url": "https://github.com/debpalash/VoiceStudio"
+    },
+    {
+      "chinese_description": "代理技能：将任何流程、想法或问题设计成 ICM 工作区（文件夹结构作为代理架构），或将现有文件夹重构为一个工作区",
+      "full_name": "RinDig/icm-architect",
+      "language": "Python",
+      "original_description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "rank": 8,
+      "stars": 6949,
+      "stars_today": 2810,
+      "url": "https://github.com/RinDig/icm-architect"
+    },
+    {
+      "chinese_description": "用于运行和训练 LLM 和扩散模型的本地 UI。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。",
+      "full_name": "unslothai/unsloth",
+      "language": "Python",
+      "original_description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "rank": 9,
+      "stars": 81539,
+      "stars_today": 476,
+      "url": "https://github.com/unslothai/unsloth"
+    },
+    {
+      "chinese_description": "生成式UI的开放标准",
+      "full_name": "thesysdev/openui",
+      "language": "TypeScript",
+      "original_description": "The Open Standard for Generative UI",
+      "rank": 10,
+      "stars": 18973,
+      "stars_today": 1055,
+      "url": "https://github.com/thesysdev/openui"
+    }
+  ],
+  "fetched_at": "2026-12-07T01:13:26.061486+08:00",
+  "source": "github-trending",
+  "target_date": "2026-12-06",
+  "warnings": []
+}
