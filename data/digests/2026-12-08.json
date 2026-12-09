@@ -1,0 +1,113 @@
+{
+  "basis": "第三方保存的 GitHub Trending 滚动日榜，项目简介和语言使用当前信息",
+  "content_hash": "fd29e495ea433f49b250997b1ef767e8695e4b0900a720fa44b9fc6d8ffde968",
+  "entries": [
+    {
+      "chinese_description": "代理技能：将任何流程、想法或问题设计成 ICM 工作区（文件夹结构作为代理架构），或将现有文件夹重构为一个工作区",
+      "full_name": "RinDig/icm-architect",
+      "language": "Python",
+      "original_description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "rank": 1,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/RinDig/icm-architect"
+    },
+    {
+      "chinese_description": "在任何消费级硬件上运行大型 AI 模型：一键安装，适用于 Windows/Linux/Mac。Strata 推理引擎支持所有英特尔、AMD、Nvidia 和苹果硬件。",
+      "full_name": "Niko1221/Strata",
+      "language": "C++",
+      "original_description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "rank": 2,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/Niko1221/Strata"
+    },
+    {
+      "chinese_description": "Bitcoin Core集成/暂存树",
+      "full_name": "bitcoin/bitcoin",
+      "language": "C++",
+      "original_description": "Bitcoin Core integration/staging tree",
+      "rank": 3,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/bitcoin/bitcoin"
+    },
+    {
+      "chinese_description": "生成式UI的开放标准",
+      "full_name": "thesysdev/openui",
+      "language": "TypeScript",
+      "original_description": "The Open Standard for Generative UI",
+      "rank": 4,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/thesysdev/openui"
+    },
+    {
+      "chinese_description": "Infisical是一个开源平台，用于保护密钥、证书、访问权限和AI代理。",
+      "full_name": "Infisical/infisical",
+      "language": "TypeScript",
+      "original_description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "rank": 5,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/Infisical/infisical"
+    },
+    {
+      "chinese_description": "针对 NVIDIA Blackwell 优化的本地推理引擎",
+      "full_name": "jesdga95/basalt",
+      "language": "C++",
+      "original_description": "Local inference engine optimized for NVIDIA Blackwell",
+      "rank": 6,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/jesdga95/basalt"
+    },
+    {
+      "chinese_description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "full_name": "magnitudedev/magnitude",
+      "language": "Rust",
+      "original_description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "rank": 7,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/magnitudedev/magnitude"
+    },
+    {
+      "chinese_description": "用于运行和训练 LLM 和扩散模型的本地 UI。支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等。",
+      "full_name": "unslothai/unsloth",
+      "language": "Python",
+      "original_description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "rank": 8,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/unslothai/unsloth"
+    },
+    {
+      "chinese_description": "适用于 Apple Silicon 的 LLM 推理服务器，具备连续批处理和 SSD 缓存功能——从 macOS 菜单栏进行管理",
+      "full_name": "jundot/omlx",
+      "language": "Python",
+      "original_description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "rank": 9,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/jundot/omlx"
+    },
+    {
+      "chinese_description": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+      "full_name": "lukasz-madon/awesome-remote-job",
+      "language": null,
+      "original_description": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+      "rank": 10,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/lukasz-madon/awesome-remote-job"
+    }
+  ],
+  "fetched_at": "2026-12-08T07:29:22+00:00",
+  "source": "antonkomarev/github-trending-archive",
+  "target_date": "2026-12-08",
+  "warnings": [
+    "本项目的快照缺失，使用[同日历史归档](https://raw.githubusercontent.com/antonkomarev/github-trending-archive/ff33ef36e3b56a568268f8e0119d7d1da8772648/archive/repository/2026/2026-12-08/(null).json)。归档未保存当时的 Star 数。",
+    "2 个项目的中文简介暂不可用，已保留英文原文"
+  ]
+}
