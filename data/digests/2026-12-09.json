@@ -1,0 +1,112 @@
+{
+  "basis": "第三方保存的 GitHub Trending 滚动日榜，项目简介和语言使用当前信息",
+  "content_hash": "ffd4e2b0e2ba15394e058b9dc3af73897f566886704a34a808c9877e17bcafd6",
+  "entries": [
+    {
+      "chinese_description": "适用于编码代理的 Chrome DevTools",
+      "full_name": "ChromeDevTools/chrome-devtools-mcp",
+      "language": "TypeScript",
+      "original_description": "Chrome DevTools for coding agents",
+      "rank": 1,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+    },
+    {
+      "chinese_description": "Kubernetes 包管理器",
+      "full_name": "helm/helm",
+      "language": "Go",
+      "original_description": "The Kubernetes Package Manager",
+      "rank": 2,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/helm/helm"
+    },
+    {
+      "chinese_description": "代理技能：将任何流程、想法或问题设计成 ICM 工作区（文件夹结构作为代理架构），或将现有文件夹重构为一个工作区",
+      "full_name": "RinDig/icm-architect",
+      "language": "Python",
+      "original_description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "rank": 3,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/RinDig/icm-architect"
+    },
+    {
+      "chinese_description": "🌊 原创的代理工具。部署智能多玩家群组，协调自主工作流，并构建对话式人工智能系统。具备自适应记忆、自学习智能、联合、向量 RAG 集成以及原生 Claude Code/Codex/Hermes 等众多集成功能",
+      "full_name": "ruvnet/ruflo",
+      "language": "TypeScript",
+      "original_description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+      "rank": 4,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/ruvnet/ruflo"
+    },
+    {
+      "chinese_description": "Prettier 是一款具有鲜明风格的formatter。",
+      "full_name": "prettier/prettier",
+      "language": "JavaScript",
+      "original_description": "Prettier is an opinionated code formatter.",
+      "rank": 5,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/prettier/prettier"
+    },
+    {
+      "chinese_description": "适用于 Kubernetes 的开放式和可扩展的持续交付解决方案。由 GitOps Toolkit 提供支持。",
+      "full_name": "fluxcd/flux2",
+      "language": "Go",
+      "original_description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+      "rank": 6,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/fluxcd/flux2"
+    },
+    {
+      "chinese_description": "学习人工智能工程！学起来。构建它。为他人交付它。",
+      "full_name": "rohitg00/ai-engineering-from-scratch",
+      "language": "Python",
+      "original_description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+      "rank": 7,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/rohitg00/ai-engineering-from-scratch"
+    },
+    {
+      "chinese_description": "生成式UI的开放标准",
+      "full_name": "thesysdev/openui",
+      "language": "TypeScript",
+      "original_description": "The Open Standard for Generative UI",
+      "rank": 8,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/thesysdev/openui"
+    },
+    {
+      "chinese_description": "免费且开源的分布式 RESTful 搜索引擎",
+      "full_name": "elastic/elasticsearch",
+      "language": "Java",
+      "original_description": "Free and Open Source, Distributed, RESTful Search Engine",
+      "rank": 9,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/elastic/elasticsearch"
+    },
+    {
+      "chinese_description": "Node.js JavaScript 运行时 ✨🐢🚀✨",
+      "full_name": "nodejs/node",
+      "language": "JavaScript",
+      "original_description": "Node.js JavaScript runtime ✨🐢🚀✨",
+      "rank": 10,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/nodejs/node"
+    }
+  ],
+  "fetched_at": "2026-12-09T05:25:39+00:00",
+  "source": "antonkomarev/github-trending-archive",
+  "target_date": "2026-12-09",
+  "warnings": [
+    "本项目的快照缺失，使用[同日历史归档](https://raw.githubusercontent.com/antonkomarev/github-trending-archive/82e86dfcb5ed5e283fcaf037e0a044e2d965407d/archive/repository/2026/2026-12-09/(null).json)。归档未保存当时的 Star 数。"
+  ]
+}
