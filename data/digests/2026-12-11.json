@@ -1,0 +1,112 @@
+{
+  "basis": "第三方保存的 GitHub Trending 滚动日榜，项目简介和语言使用当前信息",
+  "content_hash": "4bafbf7689f1b91dd51b6cc8c92371b1c38ba508eccc14aca2a104fa0653ff1e",
+  "entries": [
+    {
+      "chinese_description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "full_name": "langbot-app/LangBot",
+      "language": "Python",
+      "original_description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "rank": 1,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/langbot-app/LangBot"
+    },
+    {
+      "chinese_description": "开源推理引擎，可将模型分散到您的 GPU、RAM 和 SSD 中，以便在日常使用的 Mac 和 PC 上运行。适用于 Apple Silicon、NVIDIA、AMD、Intel 或仅 CPU。",
+      "full_name": "magnitudedev/magnitude",
+      "language": "Rust",
+      "original_description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "rank": 2,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/magnitudedev/magnitude"
+    },
+    {
+      "chinese_description": "免费的本地插件，可将工具输出排除在您的编码代理上下文窗口之外。沙盒和 SQLite FTS5 搜索，上下文中的字节数减少 99%。可与 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 以及另外 4 个代理配合使用。零遥测。",
+      "full_name": "mksglu/context-mode",
+      "language": "JavaScript",
+      "original_description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "rank": 3,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/mksglu/context-mode"
+    },
+    {
+      "chinese_description": "Salesforce 精选的用于构建应用程序的代理技能合集。针对 Agentforce Vibes 进行了优化，兼容所有 AI 工具。",
+      "full_name": "forcedotcom/sf-skills",
+      "language": "Python",
+      "original_description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "rank": 4,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/forcedotcom/sf-skills"
+    },
+    {
+      "chinese_description": "与您共同成长的代理商",
+      "full_name": "NousResearch/hermes-agent",
+      "language": "Python",
+      "original_description": "The agent that grows with you",
+      "rank": 5,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/NousResearch/hermes-agent"
+    },
+    {
+      "chinese_description": "Hindsight：会学习的代理记忆",
+      "full_name": "hindsightai/hindsight",
+      "language": "Python",
+      "original_description": "Hindsight: Agent Memory That Learns",
+      "rank": 6,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/hindsightai/hindsight"
+    },
+    {
+      "chinese_description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "full_name": "XiaomingX/ai-money-maker-handbook",
+      "language": "CSS",
+      "original_description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "rank": 7,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook"
+    },
+    {
+      "chinese_description": "一个面向 Rust 的 GPU 加速开源 UI 框架，结合了即时模式和保留模式。🚀",
+      "full_name": "zed-industries/gpui",
+      "language": "Rust",
+      "original_description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "rank": 8,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/zed-industries/gpui"
+    },
+    {
+      "chinese_description": "开源实时全球情报仪表板、REST API 和 MCP 服务器——实时地缘政治、冲突、航运瓶颈、市场和国家风险。",
+      "full_name": "koala73/worldmonitor",
+      "language": "TypeScript",
+      "original_description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "rank": 9,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/koala73/worldmonitor"
+    },
+    {
+      "chinese_description": "MiniMax Code：在成本和注意力受限的情况下提供智能",
+      "full_name": "MiniMax-AI/minimax-code",
+      "language": "TypeScript",
+      "original_description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "rank": 10,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/MiniMax-AI/minimax-code"
+    }
+  ],
+  "fetched_at": "2026-12-11T03:09:52+00:00",
+  "source": "antonkomarev/github-trending-archive",
+  "target_date": "2026-12-11",
+  "warnings": [
+    "本项目的快照缺失，使用[同日历史归档](https://raw.githubusercontent.com/antonkomarev/github-trending-archive/e5c09bc30c6739cbf04dfd4460ee0da2cc125b61/archive/repository/2026/2026-12-11/(null).json)。归档未保存当时的 Star 数。"
+  ]
+}
