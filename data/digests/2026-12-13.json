@@ -1,0 +1,110 @@
+{
+  "basis": "GitHub daily Trending 滚动榜；抓取时刻快照，不代表北京时间自然日精确增量",
+  "content_hash": "d9fa5cf9856a80d8e992bbdc926a2e74a82a6f5bbaebace48572fee2bb5418d4",
+  "entries": [
+    {
+      "chinese_description": "免费的本地插件，可将工具输出排除在您的编码代理上下文窗口之外。沙盒和 SQLite FTS5 搜索，上下文中的字节数减少 99%。可与 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 以及另外 4 个代理配合使用。零遥测。",
+      "full_name": "mksglu/context-mode",
+      "language": "JavaScript",
+      "original_description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "rank": 1,
+      "stars": 38725,
+      "stars_today": 1067,
+      "url": "https://github.com/mksglu/context-mode"
+    },
+    {
+      "chinese_description": "让您的 AI 代理像房间里最懒的高级开发人员一样思考。最好的代码是你从未写过的代码。",
+      "full_name": "DietrichGebert/ponytail",
+      "language": "JavaScript",
+      "original_description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "rank": 2,
+      "stars": 211616,
+      "stars_today": 1323,
+      "url": "https://github.com/DietrichGebert/ponytail"
+    },
+    {
+      "chinese_description": "一种用于多阶段安全审计的编码代理技能，提供经过独立验证、可由机器读取的结果",
+      "full_name": "cloudflare/security-audit-skill",
+      "language": "JavaScript",
+      "original_description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "rank": 3,
+      "stars": 86833,
+      "stars_today": 835,
+      "url": "https://github.com/cloudflare/security-audit-skill"
+    },
+    {
+      "chinese_description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "full_name": "twobirdsfly/Hentai-Park",
+      "language": "TypeScript",
+      "original_description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "rank": 4,
+      "stars": 11402,
+      "stars_today": 1651,
+      "url": "https://github.com/twobirdsfly/Hentai-Park"
+    },
+    {
+      "chinese_description": "开源实时全球情报仪表板、REST API 和 MCP 服务器——实时地缘政治、冲突、航运瓶颈、市场和国家风险。",
+      "full_name": "koala73/worldmonitor",
+      "language": "TypeScript",
+      "original_description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "rank": 5,
+      "stars": 93983,
+      "stars_today": 606,
+      "url": "https://github.com/koala73/worldmonitor"
+    },
+    {
+      "chinese_description": "Shannon是一款用于Web应用程序和API的AI渗透测试工具。它会分析您的源代码，识别攻击向量，并执行真实的漏洞利用，以便在漏洞进入生产环境之前证明其存在。",
+      "full_name": "KeygraphHQ/shannon",
+      "language": "TypeScript",
+      "original_description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "rank": 6,
+      "stars": 53249,
+      "stars_today": 78,
+      "url": "https://github.com/KeygraphHQ/shannon"
+    },
+    {
+      "chinese_description": "数百种模型和提供商。一个命令即可找到在您的硬件上运行的内容。",
+      "full_name": "AlexsJones/llmfit",
+      "language": "Rust",
+      "original_description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "rank": 7,
+      "stars": 40089,
+      "stars_today": 193,
+      "url": "https://github.com/AlexsJones/llmfit"
+    },
+    {
+      "chinese_description": "与您共同成长的代理商",
+      "full_name": "NousResearch/hermes-agent",
+      "language": "Python",
+      "original_description": "The agent that grows with you",
+      "rank": 8,
+      "stars": 271525,
+      "stars_today": 579,
+      "url": "https://github.com/NousResearch/hermes-agent"
+    },
+    {
+      "chinese_description": "Kronos：金融市场语言的基础模型",
+      "full_name": "shiyu-coder/Kronos",
+      "language": "Python",
+      "original_description": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "rank": 9,
+      "stars": 48985,
+      "stars_today": 65,
+      "url": "https://github.com/shiyu-coder/Kronos"
+    },
+    {
+      "chinese_description": "面向受严格监管的团队以及希望在自己电脑上使用人工智能的任何人的私人人工智能代理。完全离线运行的开源 Python 代理框架。",
+      "full_name": "MervinPraison/PraisonAI",
+      "language": "Python",
+      "original_description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "rank": 10,
+      "stars": 10219,
+      "stars_today": 27,
+      "url": "https://github.com/MervinPraison/PraisonAI"
+    }
+  ],
+  "fetched_at": "2026-12-14T01:53:17.980812+08:00",
+  "source": "github-trending",
+  "target_date": "2026-12-13",
+  "warnings": []
+}
