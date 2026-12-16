@@ -1,0 +1,112 @@
+{
+  "basis": "第三方保存的 GitHub Trending 滚动日榜，项目简介和语言使用当前信息",
+  "content_hash": "fc1017fe92534e4bdc375c9055ea563dcc07c0f5bb3f0840514b03fe003a2839",
+  "entries": [
+    {
+      "chinese_description": "开源 AI 视频编辑器：使用 Claude Code、Codex 或免费的 Studio 应用编辑您自己的视频片段，或创建和重制任何视频。编写 HTML，渲染 MP4。由 HeyGen 提供。",
+      "full_name": "heygen-com/hyperframes",
+      "language": "TypeScript",
+      "original_description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "rank": 1,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/heygen-com/hyperframes"
+    },
+    {
+      "chinese_description": "免费的本地插件，可将工具输出排除在您的编码代理上下文窗口之外。沙盒和 SQLite FTS5 搜索，上下文中的字节数减少 99%。可与 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 以及另外 4 个代理配合使用。零遥测。",
+      "full_name": "mksglu/context-mode",
+      "language": "JavaScript",
+      "original_description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "rank": 2,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/mksglu/context-mode"
+    },
+    {
+      "chinese_description": "开源、自托管的客户支持平台，采用单个二进制文件。Intercom、Zendesk、Chatwoot 的轻量级替代方案。",
+      "full_name": "abhinavxd/libredesk",
+      "language": "Go",
+      "original_description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "rank": 3,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/abhinavxd/libredesk"
+    },
+    {
+      "chinese_description": "用 Rust 重写的 Minecraft 26.3。",
+      "full_name": "horizon-rust/horizon",
+      "language": "Rust",
+      "original_description": "Minecraft 26.3 rewritten in Rust.",
+      "rank": 4,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/horizon-rust/horizon"
+    },
+    {
+      "chinese_description": "Codex 技能目录",
+      "full_name": "openai/skills",
+      "language": "Python",
+      "original_description": "Skills Catalog for Codex",
+      "rank": 5,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/openai/skills"
+    },
+    {
+      "chinese_description": "通过终端、应用程序、IDE或手机，以及现在通过浏览器（使用OpenClaw等原生浏览器会话，支持多Harness + 多模型，支持语音 + 符合服务条款），免费使用Claude Code、Codex、Antigravity、VSCode、Pi和OpenCode（以及其他6个Harness）（超过13亿个免费代币）。",
+      "full_name": "Alishahryar1/free-claude-code",
+      "language": "Python",
+      "original_description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "rank": 6,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/Alishahryar1/free-claude-code"
+    },
+    {
+      "chinese_description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "full_name": "twobirdsfly/Hentai-Park",
+      "language": "TypeScript",
+      "original_description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "rank": 7,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/twobirdsfly/Hentai-Park"
+    },
+    {
+      "chinese_description": "数百种模型和提供商。一个命令即可找到在您的硬件上运行的内容。",
+      "full_name": "AlexsJones/llmfit",
+      "language": "Rust",
+      "original_description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "rank": 8,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/AlexsJones/llmfit"
+    },
+    {
+      "chinese_description": "Shannon是一款用于Web应用程序和API的AI渗透测试工具。它会分析您的源代码，识别攻击向量，并执行真实的漏洞利用，以便在漏洞进入生产环境之前证明其存在。",
+      "full_name": "KeygraphHQ/shannon",
+      "language": "TypeScript",
+      "original_description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "rank": 9,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/KeygraphHQ/shannon"
+    },
+    {
+      "chinese_description": "与您共同成长的代理商",
+      "full_name": "NousResearch/hermes-agent",
+      "language": "Python",
+      "original_description": "The agent that grows with you",
+      "rank": 10,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/NousResearch/hermes-agent"
+    }
+  ],
+  "fetched_at": "2026-12-15T04:47:58+00:00",
+  "source": "antonkomarev/github-trending-archive",
+  "target_date": "2026-12-15",
+  "warnings": [
+    "本项目的快照缺失，使用[同日历史归档](https://raw.githubusercontent.com/antonkomarev/github-trending-archive/6926977a19bdfb4f2d957ffa0b93f6b9228673da/archive/repository/2026/2026-12-15/(null).json)。归档未保存当时的 Star 数。"
+  ]
+}
