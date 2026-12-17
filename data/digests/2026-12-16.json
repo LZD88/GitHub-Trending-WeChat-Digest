@@ -1,0 +1,112 @@
+{
+  "basis": "第三方保存的 GitHub Trending 滚动日榜，项目简介和语言使用当前信息",
+  "content_hash": "92246fe78ada6b05f9d8e9450b6cb9be125f34db63734d40c28cb3a260195bd5",
+  "entries": [
+    {
+      "chinese_description": "用于红队的自主黑客代理",
+      "full_name": "BitterSecurity/Decepticon",
+      "language": "Python",
+      "original_description": "Autonomous Hacking Agent for Red Team",
+      "rank": 1,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/BitterSecurity/Decepticon"
+    },
+    {
+      "chinese_description": "开源 AI 视频编辑器：使用 Claude Code、Codex 或免费的 Studio 应用编辑您自己的视频片段，或创建和重制任何视频。编写 HTML，渲染 MP4。由 HeyGen 提供。",
+      "full_name": "heygen-com/hyperframes",
+      "language": "TypeScript",
+      "original_description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "rank": 2,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/heygen-com/hyperframes"
+    },
+    {
+      "chinese_description": "与您共同成长的代理商",
+      "full_name": "NousResearch/hermes-agent",
+      "language": "Python",
+      "original_description": "The agent that grows with you",
+      "rank": 3,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/NousResearch/hermes-agent"
+    },
+    {
+      "chinese_description": "用 Rust 重写的 Minecraft 26.3。",
+      "full_name": "horizon-rust/horizon",
+      "language": "Rust",
+      "original_description": "Minecraft 26.3 rewritten in Rust.",
+      "rank": 4,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/horizon-rust/horizon"
+    },
+    {
+      "chinese_description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "full_name": "twobirdsfly/Hentai-Park",
+      "language": "TypeScript",
+      "original_description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "rank": 5,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/twobirdsfly/Hentai-Park"
+    },
+    {
+      "chinese_description": "行之有效的代理技能框架和软件开发方法。",
+      "full_name": "obra/superpowers",
+      "language": "Shell",
+      "original_description": "An agentic skills framework & software development methodology that works.",
+      "rank": 6,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/obra/superpowers"
+    },
+    {
+      "chinese_description": "免费的本地插件，可将工具输出排除在您的编码代理上下文窗口之外。沙盒和 SQLite FTS5 搜索，上下文中的字节数减少 99%。可与 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 以及另外 4 个代理配合使用。零遥测。",
+      "full_name": "mksglu/context-mode",
+      "language": "JavaScript",
+      "original_description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "rank": 7,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/mksglu/context-mode"
+    },
+    {
+      "chinese_description": "Kronos：金融市场语言的基础模型",
+      "full_name": "shiyu-coder/Kronos",
+      "language": "Python",
+      "original_description": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "rank": 8,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/shiyu-coder/Kronos"
+    },
+    {
+      "chinese_description": "真正工程师的技能。直接来自我的.agents目录。",
+      "full_name": "mattpocock/skills",
+      "language": "Shell",
+      "original_description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "rank": 9,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/mattpocock/skills"
+    },
+    {
+      "chinese_description": "一款快速的本地 Microsoft Teams 聊天客户端。",
+      "full_name": "danieldaeschle/rusty-teams",
+      "language": "Rust",
+      "original_description": "A fast, native Microsoft Teams chat client.",
+      "rank": 10,
+      "stars": null,
+      "stars_today": null,
+      "url": "https://github.com/danieldaeschle/rusty-teams"
+    }
+  ],
+  "fetched_at": "2026-12-16T00:58:31+00:00",
+  "source": "antonkomarev/github-trending-archive",
+  "target_date": "2026-12-16",
+  "warnings": [
+    "本项目的快照缺失，使用[同日历史归档](https://raw.githubusercontent.com/antonkomarev/github-trending-archive/44369c0f24308c4cf7985ca8be4d00d8958cf632/archive/repository/2026/2026-12-16/(null).json)。归档未保存当时的 Star 数。"
+  ]
+}
