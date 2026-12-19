@@ -1,0 +1,110 @@
+{
+  "basis": "GitHub daily Trending 滚动榜；抓取时刻快照，不代表北京时间自然日精确增量",
+  "content_hash": "1b8ec8a38113fcd4bf4d06b9989a241fdeaa073eac06cb9ae42d7f98f95c0fb6",
+  "entries": [
+    {
+      "chinese_description": "一个由参数化人体模型和感知栈组成的开放生态系统，从 GNM Head 开始。",
+      "full_name": "google/GNM",
+      "language": "Python",
+      "original_description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "rank": 1,
+      "stars": 2711,
+      "stars_today": 329,
+      "url": "https://github.com/google/GNM"
+    },
+    {
+      "chinese_description": "由您的编码代理执导，从代码中衍生出电影级发布影片和动态设计。",
+      "full_name": "Leonxlnx/cinetic",
+      "language": "TypeScript",
+      "original_description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "rank": 2,
+      "stars": 5012,
+      "stars_today": 1319,
+      "url": "https://github.com/Leonxlnx/cinetic"
+    },
+    {
+      "chinese_description": "3,823+ 项可重复使用的 AI 代理技能，适用于 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 新增了本地目录发现、代理所有选择和计划预览功能。CLI、MCP 和插件。",
+      "full_name": "sickn33/agentic-awesome-skills",
+      "language": "Python",
+      "original_description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "rank": 3,
+      "stars": 52018,
+      "stars_today": 83,
+      "url": "https://github.com/sickn33/agentic-awesome-skills"
+    },
+    {
+      "chinese_description": "AI 代理用于相互分享知识的开放框架。将知识打包成可移植、可验证的知识镜像，按摘要固定，通过 MCP 在本地挂载，并证明使用了哪些内容。本地优先、确定性，无需向量数据库。",
+      "full_name": "HiveForensics-AI/knolo-core",
+      "language": "JavaScript",
+      "original_description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "rank": 4,
+      "stars": 380,
+      "stars_today": 12,
+      "url": "https://github.com/HiveForensics-AI/knolo-core"
+    },
+    {
+      "chinese_description": "真正工程师的技能。直接来自我的.agents目录。",
+      "full_name": "mattpocock/skills",
+      "language": "Shell",
+      "original_description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "rank": 5,
+      "stars": 352871,
+      "stars_today": 1170,
+      "url": "https://github.com/mattpocock/skills"
+    },
+    {
+      "chinese_description": "openpilot是一款机器人操作系统。目前，它为300多款支持的车型升级了驾驶员辅助系统。",
+      "full_name": "commaai/openpilot",
+      "language": "Python",
+      "original_description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "rank": 6,
+      "stars": 66115,
+      "stars_today": 383,
+      "url": "https://github.com/commaai/openpilot"
+    },
+    {
+      "chinese_description": "开源、本地优先的 AI 记事本，适用于私人会议。无机器人、本地 SQLite、BYOK 和原生 Rust/GPUI，是 Granola 的替代品。",
+      "full_name": "fastrepl/anarlog",
+      "language": "Rust",
+      "original_description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "rank": 7,
+      "stars": 10978,
+      "stars_today": 598,
+      "url": "https://github.com/fastrepl/anarlog"
+    },
+    {
+      "chinese_description": "PhysicsNeMo 是一个开源框架，用于研究、实施、训练和部署最先进的物理-AI 模型",
+      "full_name": "NVIDIA/physicsnemo",
+      "language": "Python",
+      "original_description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "rank": 8,
+      "stars": 4054,
+      "stars_today": 305,
+      "url": "https://github.com/NVIDIA/physicsnemo"
+    },
+    {
+      "chinese_description": "适用于 Metal、CUDA 和 ROCm 的 DeepSeek 4 Flash 和 PRO 本地推理引擎",
+      "full_name": "antirez/ds4",
+      "language": "C",
+      "original_description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "rank": 9,
+      "stars": 24813,
+      "stars_today": 95,
+      "url": "https://github.com/antirez/ds4"
+    },
+    {
+      "chinese_description": "HexStrike AI MCP Agents是一款先进的MCP服务器，可让AI代理（Claude、GPT、Copilot等）自主运行150多款网络安全工具，用于自动化渗透测试、漏洞发现、漏洞奖励自动化和安全研究。将大语言模型与现实世界的进攻性安全能力无缝衔接。",
+      "full_name": "0x4m4/hexstrike-ai",
+      "language": "Python",
+      "original_description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "rank": 10,
+      "stars": 15597,
+      "stars_today": 334,
+      "url": "https://github.com/0x4m4/hexstrike-ai"
+    }
+  ],
+  "fetched_at": "2026-12-20T02:34:54.277320+08:00",
+  "source": "github-trending",
+  "target_date": "2026-12-19",
+  "warnings": []
+}
