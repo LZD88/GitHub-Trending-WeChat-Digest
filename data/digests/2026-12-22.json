@@ -1,0 +1,110 @@
+{
+  "basis": "GitHub daily Trending 滚动榜；抓取时刻快照，不代表北京时间自然日精确增量",
+  "content_hash": "b569f88a657ba512ac035c3b1a0c448dc4c9ccb88ea2699316aae96b945dff7c",
+  "entries": [
+    {
+      "chinese_description": "NVIDIA Open Computer Agent (NOCA)：一种计算机使用代理和 CLI，用于隔离目标机器上的桌面、浏览器和终端工作流。",
+      "full_name": "NVIDIA/NOCA",
+      "language": "Python",
+      "original_description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "rank": 1,
+      "stars": 7927,
+      "stars_today": 2494,
+      "url": "https://github.com/NVIDIA/NOCA"
+    },
+    {
+      "chinese_description": "一个由参数化人体模型和感知栈组成的开放生态系统，从 GNM Head 开始。",
+      "full_name": "google/GNM",
+      "language": "Python",
+      "original_description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "rank": 2,
+      "stars": 7982,
+      "stars_today": 2300,
+      "url": "https://github.com/google/GNM"
+    },
+    {
+      "chinese_description": "一款高性能分布式文件系统，旨在应对人工智能训练和推理工作负载的挑战。",
+      "full_name": "deepseek-ai/3FS",
+      "language": "C++",
+      "original_description": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
+      "rank": 3,
+      "stars": 12011,
+      "stars_today": 568,
+      "url": "https://github.com/deepseek-ai/3FS"
+    },
+    {
+      "chinese_description": "将任何网站反向工程为类型化 API 客户端。可与 Claude Code、Codex、Cursor 和 OpenCode 配合使用。",
+      "full_name": "kalil0321/reverse-api-engineer",
+      "language": "Python",
+      "original_description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "rank": 4,
+      "stars": 7330,
+      "stars_today": 457,
+      "url": "https://github.com/kalil0321/reverse-api-engineer"
+    },
+    {
+      "chinese_description": "适用于 Google 产品和技术的客服代表技能",
+      "full_name": "google/skills",
+      "language": "Python",
+      "original_description": "Agent Skills for Google products and technologies",
+      "rank": 5,
+      "stars": 26609,
+      "stars_today": 109,
+      "url": "https://github.com/google/skills"
+    },
+    {
+      "chinese_description": "超过3,899项可重复使用的人工智能代理技能，适用于Claude Code、Codex、Cursor和Gemini CLI。AAS Core 新增了本地目录发现、代理自有选择和计划预览功能。CLI、MCP 和插件。",
+      "full_name": "sickn33/agentic-awesome-skills",
+      "language": "Python",
+      "original_description": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "rank": 6,
+      "stars": 54125,
+      "stars_today": 826,
+      "url": "https://github.com/sickn33/agentic-awesome-skills"
+    },
+    {
+      "chinese_description": "“Vibe-Trading：您的个人交易代理”",
+      "full_name": "HKUDS/Vibe-Trading",
+      "language": "Python",
+      "original_description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "rank": 7,
+      "stars": 42246,
+      "stars_today": 829,
+      "url": "https://github.com/HKUDS/Vibe-Trading"
+    },
+    {
+      "chinese_description": "LLM 漏洞扫描器",
+      "full_name": "NVIDIA/garak",
+      "language": "Python",
+      "original_description": "the LLM vulnerability scanner",
+      "rank": 8,
+      "stars": 12371,
+      "stars_today": 1024,
+      "url": "https://github.com/NVIDIA/garak"
+    },
+    {
+      "chinese_description": "暂无项目简介",
+      "full_name": "google-research/harness2",
+      "language": "Python",
+      "original_description": "",
+      "rank": 9,
+      "stars": 32131,
+      "stars_today": 516,
+      "url": "https://github.com/google-research/harness2"
+    },
+    {
+      "chinese_description": "安全、快速、高效，在阿里巴巴的规模下经过实战检验。混合架构代码审查工具：确定性管道 + LLM 代理、精确的行级注释、内置多语言规则集（NPE、线程安全、XSS、SQL 注入），兼容 OpenAI 和 Anthropic。",
+      "full_name": "alibaba/open-code-review",
+      "language": "Go",
+      "original_description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "rank": 10,
+      "stars": 59882,
+      "stars_today": 55,
+      "url": "https://github.com/alibaba/open-code-review"
+    }
+  ],
+  "fetched_at": "2026-12-23T00:52:37.243370+08:00",
+  "source": "github-trending",
+  "target_date": "2026-12-22",
+  "warnings": []
+}
