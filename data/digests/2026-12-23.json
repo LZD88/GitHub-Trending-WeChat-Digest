@@ -1,0 +1,110 @@
+{
+  "basis": "GitHub daily Trending 滚动榜；抓取时刻快照，不代表北京时间自然日精确增量",
+  "content_hash": "8e235b665307dc7d1355862e23e5c1db108bb660a21e3f0189e204ba6e74bc23",
+  "entries": [
+    {
+      "chinese_description": "NVIDIA Open Computer Agent (NOCA)：一种计算机使用代理和 CLI，用于隔离目标机器上的桌面、浏览器和终端工作流。",
+      "full_name": "NVIDIA/NOCA",
+      "language": "Python",
+      "original_description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "rank": 1,
+      "stars": 10678,
+      "stars_today": 2976,
+      "url": "https://github.com/NVIDIA/NOCA"
+    },
+    {
+      "chinese_description": "一个由参数化人体模型和感知栈组成的开放生态系统，从 GNM Head 开始。",
+      "full_name": "google/GNM",
+      "language": "Python",
+      "original_description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "rank": 2,
+      "stars": 8846,
+      "stars_today": 1059,
+      "url": "https://github.com/google/GNM"
+    },
+    {
+      "chinese_description": "一款高性能分布式文件系统，旨在应对人工智能训练和推理工作负载的挑战。",
+      "full_name": "deepseek-ai/3FS",
+      "language": "C++",
+      "original_description": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
+      "rank": 3,
+      "stars": 12459,
+      "stars_today": 494,
+      "url": "https://github.com/deepseek-ai/3FS"
+    },
+    {
+      "chinese_description": "适用于 Google 产品和技术的客服代表技能",
+      "full_name": "google/skills",
+      "language": "Python",
+      "original_description": "Agent Skills for Google products and technologies",
+      "rank": 4,
+      "stars": 27065,
+      "stars_today": 430,
+      "url": "https://github.com/google/skills"
+    },
+    {
+      "chinese_description": "“Vibe-Trading：您的个人交易代理”",
+      "full_name": "HKUDS/Vibe-Trading",
+      "language": "Python",
+      "original_description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "rank": 5,
+      "stars": 42998,
+      "stars_today": 744,
+      "url": "https://github.com/HKUDS/Vibe-Trading"
+    },
+    {
+      "chinese_description": "LLM 漏洞扫描器",
+      "full_name": "NVIDIA/garak",
+      "language": "Python",
+      "original_description": "the LLM vulnerability scanner",
+      "rank": 6,
+      "stars": 12840,
+      "stars_today": 508,
+      "url": "https://github.com/NVIDIA/garak"
+    },
+    {
+      "chinese_description": "暂无项目简介",
+      "full_name": "google-research/harness2",
+      "language": "Python",
+      "original_description": "",
+      "rank": 7,
+      "stars": 32925,
+      "stars_today": 839,
+      "url": "https://github.com/google-research/harness2"
+    },
+    {
+      "chinese_description": "安全、快速、高效，在阿里巴巴的规模下经过实战检验。混合架构代码审查工具：确定性管道 + LLM 代理、精确的行级注释、内置多语言规则集（NPE、线程安全、XSS、SQL 注入），兼容 OpenAI 和 Anthropic。",
+      "full_name": "alibaba/open-code-review",
+      "language": "Go",
+      "original_description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "rank": 8,
+      "stars": 60282,
+      "stars_today": 419,
+      "url": "https://github.com/alibaba/open-code-review"
+    },
+    {
+      "chinese_description": "排名第一的开源渗透测试工具",
+      "full_name": "openhackai/OpenHack",
+      "language": "TypeScript",
+      "original_description": "The #1 Open Source Pentest Harness",
+      "rank": 9,
+      "stars": 5591,
+      "stars_today": 821,
+      "url": "https://github.com/openhackai/OpenHack"
+    },
+    {
+      "chinese_description": "面向使用Codex、Claude、Cursor和其他AI编码代理的设计师和开发者的代理技能。在DesignCode，我教授使用AI工具构建应用程序和游戏的课程。",
+      "full_name": "MengTo/Skills",
+      "language": "HTML",
+      "original_description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+      "rank": 10,
+      "stars": 13553,
+      "stars_today": 571,
+      "url": "https://github.com/MengTo/Skills"
+    }
+  ],
+  "fetched_at": "2026-12-24T01:25:16.063915+08:00",
+  "source": "github-trending",
+  "target_date": "2026-12-23",
+  "warnings": []
+}
