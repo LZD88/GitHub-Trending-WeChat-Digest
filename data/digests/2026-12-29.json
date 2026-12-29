@@ -1,0 +1,110 @@
+{
+  "basis": "GitHub daily Trending 滚动榜；抓取时刻快照，不代表北京时间自然日精确增量",
+  "content_hash": "6877295ee63c279f96abad3ae4fd4d3623b9c2c17011c34db59dd04f85478bb9",
+  "entries": [
+    {
+      "chinese_description": "将请求转化为 2D 游戏美术的 Agent 技能：角色、动作、地图，现在还有您可以在浏览器中游玩的完整游戏。",
+      "full_name": "0x0funky/agent-sprite-forge",
+      "language": "Python",
+      "original_description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "rank": 1,
+      "stars": 12708,
+      "stars_today": 2028,
+      "url": "https://github.com/0x0funky/agent-sprite-forge"
+    },
+    {
+      "chinese_description": "用于红队的自主黑客代理",
+      "full_name": "BitterSecurity/Decepticon",
+      "language": "Python",
+      "original_description": "Autonomous Hacking Agent for Red Team",
+      "rank": 2,
+      "stars": 29950,
+      "stars_today": 2514,
+      "url": "https://github.com/BitterSecurity/Decepticon"
+    },
+    {
+      "chinese_description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "full_name": "Thysrael/Horizon",
+      "language": "Python",
+      "original_description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "rank": 3,
+      "stars": 23593,
+      "stars_today": 1223,
+      "url": "https://github.com/Thysrael/Horizon"
+    },
+    {
+      "chinese_description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "full_name": "thisnick/agent-wechat",
+      "language": "Rust",
+      "original_description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "rank": 4,
+      "stars": 5036,
+      "stars_today": 1875,
+      "url": "https://github.com/thisnick/agent-wechat"
+    },
+    {
+      "chinese_description": "Render Anything引擎：告诉您的AI要制作什么。视频、动态图形、3D 和游戏，以 React 和 TypeScript 的形式呈现，在您自己的 GPU 上渲染。Rust + Bevy、macOS、Linux 和 Windows。",
+      "full_name": "shinyobjectz/raea",
+      "language": "TypeScript",
+      "original_description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+      "rank": 5,
+      "stars": 7483,
+      "stars_today": 222,
+      "url": "https://github.com/shinyobjectz/raea"
+    },
+    {
+      "chinese_description": "RAGFlow 是一个原生于代理的数据库：一个检索增强生成 (RAG) 引擎，已发展成为上下文基础设施。",
+      "full_name": "infiniflow/ragflow",
+      "language": "Go",
+      "original_description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "rank": 6,
+      "stars": 96552,
+      "stars_today": 273,
+      "url": "https://github.com/infiniflow/ragflow"
+    },
+    {
+      "chinese_description": "让您的AI代理拥有“眼睛”，能够“看到”整个互联网。阅读和搜索 Twitter、Reddit、YouTube、GitHub、哔哩哔哩、小红书——一个 CLI，零 API 费用。",
+      "full_name": "Panniantong/Agent-Reach",
+      "language": "Python",
+      "original_description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "rank": 7,
+      "stars": 130016,
+      "stars_today": 1682,
+      "url": "https://github.com/Panniantong/Agent-Reach"
+    },
+    {
+      "chinese_description": "真正工程师的技能。直接来自我的.agents目录。",
+      "full_name": "mattpocock/skills",
+      "language": "Shell",
+      "original_description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "rank": 8,
+      "stars": 360531,
+      "stars_today": 1073,
+      "url": "https://github.com/mattpocock/skills"
+    },
+    {
+      "chinese_description": "您的编码代理的设计词汇。使用“润色”和“加粗”进行引导，使用“点评”和“审核”进行审阅，在交付之前发现 AI 瑕疵。",
+      "full_name": "pbakaus/impeccable",
+      "language": "Rust",
+      "original_description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "rank": 9,
+      "stars": 132799,
+      "stars_today": 528,
+      "url": "https://github.com/pbakaus/impeccable"
+    },
+    {
+      "chinese_description": "我们正在从零开始重建并开源全球软件。",
+      "full_name": "HeyPuter/everything",
+      "language": "JavaScript",
+      "original_description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "rank": 10,
+      "stars": 17086,
+      "stars_today": 865,
+      "url": "https://github.com/HeyPuter/everything"
+    }
+  ],
+  "fetched_at": "2026-12-30T02:53:49.233035+08:00",
+  "source": "github-trending",
+  "target_date": "2026-12-29",
+  "warnings": []
+}
