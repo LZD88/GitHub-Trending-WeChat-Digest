@@ -1,0 +1,110 @@
+{
+  "basis": "GitHub daily Trending 滚动榜；抓取时刻快照，不代表北京时间自然日精确增量",
+  "content_hash": "b4fc0ebcbecd55edb6228e8d8e9e1e5e39a2e0e98a096cbaf4fced9e01c945f5",
+  "entries": [
+    {
+      "chinese_description": "适用于 Windows、Linux、Hackintosh 和所有可 EFI 引导系统的 UEFI 预驱动 NVIDIA GPU 解锁器（SS+rebar+GPC/TPC 等）（Rust）：SEC2 清洗器 -> FWSEC/WPR2 -> 签名引导器 -> 通用任意 PLM 攻击 falcgen 负载。已在大多数 RTX 20、30、40 和 GTX 16 系列上验证。",
+      "full_name": "physicsdolphin/nv-uefi-unlocker",
+      "language": "Rust",
+      "original_description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "rank": 1,
+      "stars": 9067,
+      "stars_today": 1568,
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker"
+    },
+    {
+      "chinese_description": "真正工程师的技能。直接来自我的.agents目录。",
+      "full_name": "mattpocock/skills",
+      "language": "Shell",
+      "original_description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "rank": 2,
+      "stars": 364426,
+      "stars_today": 1052,
+      "url": "https://github.com/mattpocock/skills"
+    },
+    {
+      "chinese_description": "Firecrawl 是一种知识基础设施，旨在让您的代理更智能。它将您的代理连接到网络，并连接到我们的万物图书馆Alexandria。",
+      "full_name": "firecrawl/firecrawl",
+      "language": "TypeScript",
+      "original_description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "rank": 3,
+      "stars": 228060,
+      "stars_today": 912,
+      "url": "https://github.com/firecrawl/firecrawl"
+    },
+    {
+      "chinese_description": "SSH、SFTP、端口转发、VNC/RDP、AI 助手和 MCP 都在一个原生窗口中——Viva 上的 Go 桌面应用，无需 Webview。还可以通过 Docker 在浏览器中运行。",
+      "full_name": "t8y2/motty",
+      "language": "Go",
+      "original_description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+      "rank": 4,
+      "stars": 6778,
+      "stars_today": 160,
+      "url": "https://github.com/t8y2/motty"
+    },
+    {
+      "chinese_description": "数百种模型和提供商。一个命令即可找到在您的硬件上运行的内容。",
+      "full_name": "AlexsJones/llmfit",
+      "language": "Rust",
+      "original_description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "rank": 5,
+      "stars": 42362,
+      "stars_today": 37,
+      "url": "https://github.com/AlexsJones/llmfit"
+    },
+    {
+      "chinese_description": "在思考和行动的同时，看、听和说。",
+      "full_name": "OpenBMB/MiniCPM-o",
+      "language": "Python",
+      "original_description": "See, listen, and speak while thinking and acting.",
+      "rank": 6,
+      "stars": 28276,
+      "stars_today": 365,
+      "url": "https://github.com/OpenBMB/MiniCPM-o"
+    },
+    {
+      "chinese_description": "Shannon是一款用于Web应用程序和API的人工智能渗透测试工具。它会分析您的源代码，识别攻击向量，并执行真实的漏洞利用，以便在漏洞进入生产环境之前证明其存在。",
+      "full_name": "KeygraphHQ/shannon",
+      "language": "TypeScript",
+      "original_description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "rank": 7,
+      "stars": 56297,
+      "stars_today": 450,
+      "url": "https://github.com/KeygraphHQ/shannon"
+    },
+    {
+      "chinese_description": "🕵️‍♂️ 从 3 万个网站上按用户名收集某人的档案",
+      "full_name": "soxoj/maigret",
+      "language": "Python",
+      "original_description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "rank": 8,
+      "stars": 43496,
+      "stars_today": 683,
+      "url": "https://github.com/soxoj/maigret"
+    },
+    {
+      "chinese_description": "用Go编写的漏洞扫描器，使用https://osv.dev提供的数据",
+      "full_name": "google/osv-scanner",
+      "language": "Go",
+      "original_description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+      "rank": 9,
+      "stars": 12491,
+      "stars_today": 160,
+      "url": "https://github.com/google/osv-scanner"
+    },
+    {
+      "chinese_description": "真正独立的网络浏览器",
+      "full_name": "LadybirdBrowser/ladybird",
+      "language": "Rust",
+      "original_description": "Truly independent web browser",
+      "rank": 10,
+      "stars": 73500,
+      "stars_today": 168,
+      "url": "https://github.com/LadybirdBrowser/ladybird"
+    }
+  ],
+  "fetched_at": "2027-01-02T01:30:23.415524+08:00",
+  "source": "github-trending",
+  "target_date": "2027-01-01",
+  "warnings": []
+}
